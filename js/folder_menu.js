@@ -277,7 +277,11 @@ app.registerExtension({
       icon: "icon-[lucide--folder-open]",
       label: "Folders",
       tooltip: "Folder Launcher – open your folders",
+      class: "fl-topbar-btn",
       onClick: (e) => toggleMenu(e),
     },
   ],
+  setup() {
+    injectStyle(); // needed right away for the larger top-bar button
+  },
 });

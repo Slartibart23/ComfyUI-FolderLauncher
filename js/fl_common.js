@@ -44,6 +44,13 @@ body.fl-drag-active, body.fl-drag-active * { cursor: grabbing !important; user-s
 .fl-flash { animation: fl-flash .7s ease-out; }
 @keyframes fl-flash { 0% { background: rgba(217, 83, 79, .7); } 100% { } }
 
+/* ---- Top-bar button (only our own button; doubled class beats ComfyUI's size utilities) ---- */
+.fl-topbar-btn.fl-topbar-btn { height: 36px; padding: 0 16px; gap: 8px;
+  font-size: 14px; font-weight: 600; border-radius: 9999px; color: #fff;
+  background: #ff00ff; border: 1px solid #ff00ff; }
+.fl-topbar-btn.fl-topbar-btn:hover { background: #ff00ff; filter: brightness(1.15); }
+.fl-topbar-btn.fl-topbar-btn > i { width: 20px; height: 20px; font-size: 20px; }
+
 /* ---- Top-bar dropdown ---- */
 .fl-menu { position: fixed; z-index: 10000; min-width: 220px; max-width: min(460px, 90vw);
   max-height: 70vh; overflow-y: auto; box-sizing: border-box; padding: 4px;
