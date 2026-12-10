@@ -1,7 +1,8 @@
 """
 ComfyUI Folder Launcher
 
-A frontend-only node (like "Note") that opens any number of Windows folders
+A "Folders" menu in the ComfyUI top bar plus a frontend-only node (like "Note")
+that open any number of Windows folders
 in Explorer with one click. The Python side only provides the API endpoints
 for opening, picking and checking folders.
 """

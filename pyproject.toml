@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-folderlauncher"
-description = "Open any number of custom Windows folders in Explorer with one click, directly from a ComfyUI node. Rows grow automatically, can be named, reordered by drag & drop and are saved with the workflow."
-version = "1.0.0"
+description = "Open any number of custom Windows folders in Explorer with one click: from a global \"Folders\" menu in the ComfyUI top bar or from a node. Rows grow automatically, can be named and reordered by drag & drop."
+version = "1.1.0"
 license = { file = "LICENSE" }
 readme = "README.md"
 requires-python = ">=3.9"
